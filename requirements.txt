@@ -1,0 +1,1 @@
+python -c "import fastapi, uvicorn, sklearn, pandas, joblib, pydantic; print('\n'.join([f'fastapi=={fastapi.__version__}', f'uvicorn=={uvicorn.__version__}', f'scikit-learn=={sklearn.__version__}', f'pandas=={pandas.__version__}', f'joblib=={joblib.__version__}', f'pydantic=={pydantic.__version__}']))" > requirements.txt
