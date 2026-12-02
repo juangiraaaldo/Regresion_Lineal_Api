@@ -16,7 +16,12 @@ app = FastAPI(title="API Costo Mantenimiento")
 
 
 class ConsultaKm(BaseModel):
-    kilometros_miles: float = Field(..., gt=0, examples=[100])
+    kilometros_miles: float = Field(
+        ...,
+        gt=0,
+        le=10_000_000,  # Permite valores altos; quita 'le' si quieres sin límite superior
+        examples=[100, 5000],
+    )
 
 
 @app.get("/")
